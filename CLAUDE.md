@@ -72,4 +72,4 @@ GA4 G-5WT8VX2CKX (cuenta mktweb360@gmail.com) en `components/Analytics.tsx`:
 - Eventos `clic_amazon` y `clic_decathlon` en cada clic a cada comercio.
 - Las cookies `_ga` figuran en la política de cookies y el tratamiento, en la de privacidad.
 
-Search Console: propiedad https://www.guiadelpiscina.com/ en la cuenta `/u/1/` (mktweb360@gmail.com).
+Search Console: propiedad https://www.guiadelpiscina.com/ en la cuenta `/u/0/` (mktweb360@gmail.com; `/u/1/` es galindosjm@gmail.com y no tiene acceso a la propiedad).
